@@ -1,5 +1,5 @@
 #ifndef AppVersion
-  #define AppVersion "0.0.15"
+  #define AppVersion "0.0.16"
 #endif
 #define AppName "valorant-matchfound"
 
