@@ -49,7 +49,7 @@ Requires Windows 10 or later (64-bit).
 1. Download the installer from [Releases](https://github.com/Lapius7/valorant-matchfound/releases/latest).
 2. Run it and open the app.
 3. Install [Lapbot](https://discord.com/oauth2/authorize?client_id=1470053949263577189&integration_type=1&scope=applications.commands) to your Discord account (user install). It is needed to receive DMs.
-4. On the **Settings** tab, press the login button and approve it in your browser with your [Lapount](https://account.lapius7.com/dashboard) account. A Discord account must be linked to Lapount.
+4. On the **Settings** tab, press the login button and approve it in your browser with your [Lapount](https://id.lapius7.com/dashboard) account. A Discord account must be linked to Lapount.
 5. Press **Test DM** to check that a message arrives. If it does not, allow DMs from Lapbot in your Discord privacy settings.
 
 ## How it works
@@ -112,7 +112,7 @@ cargo build --release --target x86_64-pc-windows-gnu
 The installer is built with [Inno Setup 6](https://jrsoftware.org/isinfo.php):
 
 ```sh
-ISCC.exe /DAppVersion=0.0.16 installer/valorant-matchfound.iss
+ISCC.exe /DAppVersion=0.0.17 installer/valorant-matchfound.iss
 ```
 
 Stack: Tauri v2, Rust, React, Vite, Tailwind CSS v4, shadcn/ui.

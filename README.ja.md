@@ -49,7 +49,7 @@ Windows 10 以降の 64 ビット版に対応しています。
 1. [Releases](https://github.com/Lapius7/valorant-matchfound/releases/latest) からインストーラーをダウンロードします。
 2. 実行して、アプリを開きます。
 3. [Lapbot をアカウントに追加](https://discord.com/oauth2/authorize?client_id=1470053949263577189&integration_type=1&scope=applications.commands)します（ユーザーインストール）。DM を受け取るために必要です。
-4. **設定**タブでログインを押し、ブラウザで [Lapount](https://account.lapius7.com/dashboard) のアカウントを承認します。Lapount に Discord が連携されている必要があります。
+4. **設定**タブでログインを押し、ブラウザで [Lapount](https://id.lapius7.com/dashboard) のアカウントを承認します。Lapount に Discord が連携されている必要があります。
 5. **テスト送信**で DM が届くか確かめます。届かないときは、Discord のプライバシー設定で Lapbot からの DM を許可してください。
 
 ## しくみ
@@ -112,7 +112,7 @@ cargo build --release --target x86_64-pc-windows-gnu
 インストーラーは [Inno Setup 6](https://jrsoftware.org/isinfo.php) で作ります。
 
 ```sh
-ISCC.exe /DAppVersion=0.0.16 installer/valorant-matchfound.iss
+ISCC.exe /DAppVersion=0.0.17 installer/valorant-matchfound.iss
 ```
 
 構成: Tauri v2、Rust、React、Vite、Tailwind CSS v4、shadcn/ui。

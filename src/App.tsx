@@ -120,7 +120,7 @@ function Setup({ s, busy, run }: { s: Snap; busy: boolean; run: (c: string) => P
           <p className="text-lg leading-7 font-medium">{t("setup.discordTitle")}</p>
           <p className="text-muted-foreground">{t("setup.discordDesc")}</p>
           <div className="flex gap-2">
-            <Button className="h-10 flex-1" onClick={() => openUrl("https://account.lapius7.com/dashboard")}>{t("setup.linkDiscord")}</Button>
+            <Button className="h-10 flex-1" onClick={() => openUrl("https://id.lapius7.com/dashboard")}>{t("setup.linkDiscord")}</Button>
             <Button variant="outline" className="h-10" disabled={busy} onClick={() => run("refresh_profile")}>{t("setup.confirm")}</Button>
           </div>
         </>
@@ -422,7 +422,7 @@ function AccountCard({ p, email, botMissing }: { p: Profile | null; email: strin
             <TriangleAlert className="mt-0.5 size-4 flex-none text-[#d99a7c]" aria-hidden />
             <span>{t("account.noDiscord.title")}</span>
           </p>
-          <Button variant="secondary" className="h-10 bg-card" onClick={() => openUrl("https://account.lapius7.com/dashboard")}>{t("account.noDiscord.button")}</Button>
+          <Button variant="secondary" className="h-10 bg-card" onClick={() => openUrl("https://id.lapius7.com/dashboard")}>{t("account.noDiscord.button")}</Button>
           <p className="text-xs leading-4 text-muted-foreground">{t("account.noDiscord.note")}</p>
         </div>
       )}
